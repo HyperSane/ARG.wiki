@@ -1,5 +1,15 @@
 Welcome to the AARPG wiki!
 
+# Wiki-Directory
+
+1. [RainDrop-Guide](https://github.com/HyperSane/AARPG/wiki/RainDrop%E2%80%90Guide/)
+
+## Table of Contents:
+
+1. 
+
+
+
 # Looking for like-minded philosophers Etc,  to connect with and potentially promote in the AARPG community.
 https://github.com/HyperSane/AARPG/discussions
 https://steamcommunity.com/groups/Hyper-Sanity/discussions
