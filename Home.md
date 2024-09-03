@@ -4,6 +4,8 @@
 
 # Welcome to the AARPG Wiki!
 
+# Game-Updates: https://github.com/HyperSane/AARPG/blob/main/Game-Guide.md
+
 ## Table of Contents
 
 1. [LICENSE](#license)
@@ -41,7 +43,7 @@
 ## Wiki-Directory
 
 1. [RainDrop-Guide](https://github.com/HyperSane/AARPG/wiki/RainDrop%E2%80%90Guide/)
-
+2. [Game-Inspirations(Western)](https://github.com/HyperSane/AARPG/wiki/Hyper%E2%80%90Sane-Inspirations)
 ---
 
 ## Community & Connections
