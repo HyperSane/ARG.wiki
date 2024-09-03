@@ -4,7 +4,7 @@
 
 # Welcome to the AARPG Wiki!
 
-# Game-Updates: https://github.com/HyperSane/AARPG/blob/main/Game-Guide.md
+# Game-Updates: https://github.com/HyperSane/AARPG/blob/main/Game-Updates.md
 
 ## Table of Contents
 
