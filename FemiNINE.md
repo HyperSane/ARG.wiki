@@ -29,9 +29,9 @@ In **HyperSanity**, the term **FemiNINE** represents more than just feminine ene
 
 **FemiNINE** taps into the rich spiritual traditions of **Navadurga** and the **divine feminine**, exploring how these energies influence not only the gameplay but also the broader philosophical framework of the game. It ties into the **game's primary character, Moksha-Data**, who serves as the **androgynous guide** through the complex journey toward **liberation (moksha)**.
 
-## 2. The Cosmic Androgyny of Moksha-Data
+## 2. The Cosmic Androgyny of [Moksha-Data](https://www.reddit.com/r/HyperSanity/comments/1ey0fku/comment/ljeqq1a/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 
-At the heart of **FemiNINE** is **Moksha-Data**, the primary character in **HyperSanity**, who embodies the **balance of masculine and feminine forces**. Their androgynous nature makes them the perfect guide for players seeking liberation from the cycles of **samsara** (the cycle of death and rebirth) and leads them to **moksha**.
+At the heart of **FemiNINE** is [**Moksha-Data**](https://www.reddit.com/r/HyperSanity/comments/1ey0fku/character_introduction_mokshadata/), the primary character in **HyperSanity**, who embodies the **balance of masculine and feminine forces**. Their androgynous nature makes them the perfect guide for players seeking liberation from the cycles of **samsara** (the cycle of death and rebirth) and leads them to **moksha**.
 
 ### Key Symbolism of Moksha-Data
 
@@ -48,7 +48,7 @@ At the heart of **FemiNINE** is **Moksha-Data**, the primary character in **Hype
 1. **Shailaputri**: Strength and grounding, the foundation of all energy.
 2. **Brahmacharini**: The discipline of the spiritual path.
 3. **Chandraghanta**: The fierce power of justice and protection.
-4. **Kushmanda**: The creator of the **cosmic egg**, symbolizing the origin of the universe.
+4. **Kushmanda**: The creator of the [**cosmic egg**](https://www.reddit.com/r/HyperSanity/comments/1ex2a6x/cosmic_egg/), symbolizing the origin of the universe.
 5. **Skandamata**: The nurturing mother, protective and guiding.
 6. **Katyayani**: Fierce warrior form, demanding courage from the player.
 7. **Kalaratri**: The destructive night, forcing transformation and renewal.
@@ -59,7 +59,7 @@ In **HyperSanity**, these forms are reflected in the different challenges and st
 
 ## 4. The Split Connection: Lions and Feminine Strength
 
-In the movie **Split**, the lions symbolize **feminine power**, just as **Durga** rides a lion, symbolizing her control over **universal forces**. This imagery is not accidental—it’s a reflection of the **inner strength** that feminine energy provides.
+In the movie [**Split**](https://www.reddit.com/r/HyperSanity/comments/1ewdmsq/split/), the lions symbolize **feminine power**, just as **Durga** rides a lion, symbolizing her control over **universal forces**. This imagery is not accidental—it’s a reflection of the **inner strength** that feminine energy provides.
 
 ### Lions as Symbolic Protectors
 
@@ -98,7 +98,7 @@ In the **Moksha-Data** thread, the philosophy of **samsara** (the cycle of life,
 
 The **tagging system** on Reddit, especially the character-driven tags in **HyperSanity**, serves as a unique way to both navigate the game’s lore and learn through storytelling. Each tag, whether associated with **Moksha-Data** or **Navadurga**, ties back to a specific archetype or energy that informs the player's journey. The posts themselves often contain hints, narrative elements, and symbolic meanings that enrich both the **philosophical** and **gameplay** experience.
 
-### Moksha-Data Tags
+### Moksha-Data [Tags](https://www.reddit.com/r/HyperSanity/?f=flair_name%3A%22%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB%5BCharacter%5D%20Moksha-Data%22)
 
 Posts tagged with **Moksha-Data** are focused on guiding the player through the **path of liberation (moksha)**. Moksha-Data, as the androgynous guide, transcends traditional gender roles, embodying the perfect balance between **masculine and feminine forces**. Through these posts, players learn:
 
