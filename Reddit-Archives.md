@@ -6,6 +6,16 @@ This serves as not only a way to easily track reddit posts, but also a 1:1 copy 
 
 Click Images to go to the reddit post.
 
+Raindrop Links of Reddit posts here: https://raindrop.io/HyperSane/reddit-47888741
+
+Embed Here - <iframe style="border: 0; width: 100%; height: 450px;" allowfullscreen frameborder="0" src="https://raindrop.io/HyperSane/reddit-47888741/embed/theme=dark"></iframe>
+
+Preview: 
+
+![2024-09-17 10-26-12 (Custom) (1)](https://github.com/user-attachments/assets/d9817275-2a6c-4c53-9613-ce2cfdf50d52)
+
+
+
 ## Table of Contents
 
 # Archives 1:1
