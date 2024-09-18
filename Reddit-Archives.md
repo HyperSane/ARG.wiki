@@ -6,6 +6,8 @@ This serves as not only a way to easily track reddit posts, but also a 1:1 copy 
 
 Click Images to go to the reddit post.
 
+---
+
 Raindrop Links of Reddit posts here: https://raindrop.io/HyperSane/reddit-47888741
 
 Embed Here - <iframe style="border: 0; width: 100%; height: 450px;" allowfullscreen frameborder="0" src="https://raindrop.io/HyperSane/reddit-47888741/embed/theme=dark"></iframe>
