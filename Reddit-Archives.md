@@ -1,5 +1,10 @@
 WIP
 
+# About
+
+This serves as not only a way to easily track reddit posts, but also a 1:1 copy of said posts in pdf formats that have OCR/Annotations.
+
+
 ## Table of Contents
 
 # Archives 1:1
