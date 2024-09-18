@@ -12,6 +12,8 @@ The Wiki is evolving along with the game. The following guides and articles will
 1. **[RainDrop-Guide](https://github.com/HyperSane/AARPG/wiki/RainDrop%E2%80%90Guide)**: Learn how to use RainDrop, a key platform for organizing and accessing game materials quickly.
 2. **[Hyper-Sane Inspirations](https://github.com/HyperSane/AARPG/wiki/Hyper%E2%80%90Sane-Inspirations)**: Dive into the various influences that shaped the game's philosophy, including movies, characters, and personal reflections that have guided its development.
 
+Track Reddit Posts and Archives here: https://github.com/HyperSane/AARPG/wiki/Reddit-Archives
+
 ---
 
 ## Table of Contents
