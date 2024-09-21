@@ -4,7 +4,7 @@
 
 # Welcome to the ARRPG Wiki!
 
-**AARPG** is an immersive puzzle game blending philosophy, mystery, and interactive storytelling. This Wiki will serve as your guide to understanding the game’s structure, resources, and how to navigate its different platforms like GitHub, Reddit, RainDrop, and more.
+**ARRPG** is an immersive puzzle game blending philosophy, mystery, and interactive storytelling. This Wiki will serve as your guide to understanding the game’s structure, resources, and how to navigate its different platforms like GitHub, Reddit, RainDrop, and more.
 
 ## Wiki-Directory
 The Wiki is evolving along with the game. The following guides and articles will help you navigate the core game systems and content:
