@@ -27,6 +27,8 @@ Preview:
 - [HyperSanity](#Hyper-Sanity)
 
 
+- [Numerology](#Numerology)
+  - [Mega Thread 1](##Mega-thread-1)
 
 
 # Archives 1:1
