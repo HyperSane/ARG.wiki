@@ -20,6 +20,15 @@ Preview:
 
 ## Table of Contents
 
+- [Archives 1:1](#archives-11)
+  - [Philosophy](##)
+
+
+- [HyperSanity](#Hyper-Sanity)
+
+
+
+
 # Archives 1:1
 ## Philosophy
 
@@ -42,3 +51,13 @@ Preview:
 
 
 [RainDrop Link](https://raindrop.io/HyperSane/hyper-sanity-48887886)
+
+# Numerology
+
+## Mega Thread 1
+
+https://www.reddit.com/r/HyperSanity/comments/1gbgodp/numerology_mega_thread/
+
+
+[332 - Numerology - Mega Thread _ r_HyperSanity.pdf](https://github.com/user-attachments/files/17529110/332.-.Numerology.-.Mega.Thread._.r_HyperSanity.pdf)
+
