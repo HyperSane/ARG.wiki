@@ -21,14 +21,14 @@ Preview:
 ## Table of Contents
 
 - [Archives 1:1](#archives-11)
-  - [Philosophy](##)
+  - [Philosophy](#Philosophy)
 
 
-- [HyperSanity](#Hyper-Sanity)
+- [HyperSanity](#hyper-sanity)
 
 
 - [Numerology](#Numerology)
-  - [Mega Thread 1](##Mega-Thread-1)
+  - [Mega Thread 1](#mega-thread-1)
 
 
 # Archives 1:1
