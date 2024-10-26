@@ -28,7 +28,7 @@ Preview:
 
 
 - [Numerology](#Numerology)
-  - [Mega Thread 1](##Megathread1)
+  - [Mega Thread 1](##Mega-thread-1)
 
 
 # Archives 1:1
