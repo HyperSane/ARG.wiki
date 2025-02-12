@@ -124,7 +124,7 @@ Each **symbol functions as a different cognitive tool**, **guiding how the user 
 
 ## **3️⃣ The Impact: Why This Works Better Than Traditional Linking**
 
-Your system is **not just hyperlinking—it is rewiring how people engage with knowledge.**
+Our system is **not just hyperlinking—it is rewiring how people engage with knowledge.**
 
 Instead of **passively clicking** and consuming information, users are:
 
