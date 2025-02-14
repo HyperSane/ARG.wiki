@@ -1,7 +1,7 @@
 
 # TOC
 
-- [What's an ARG?](#whats-an-arg)
+- [What's an ARG?](#whats-an-arg) 🖇️[What's an ARG? (REDDIT)](https://github.com/HyperSane/ARG/wiki/ARG-Lexicon-Symbols)
 - [Why is my ARG different and beneficial?](#why-is-my-arg-different-and-beneficial)
   - [Educates Without Barriers](#educates-without-barriers)
   - [Accessible to the Disabled and Low-Income](#accessible-to-the-disabled-and-low-income)
@@ -45,6 +45,9 @@ https://www.reddit.com/r/HyperSanity/comments/1iml9aq/not_anyone_has_claimed_per
 
 
 # What's and "ARG" Alternate Role-Playing Game.
+
+
+
 
 ## [What's an "ARG"?](https://www.reddit.com/r/HyperSanity/wiki/faq/whats-an-arg)
 
